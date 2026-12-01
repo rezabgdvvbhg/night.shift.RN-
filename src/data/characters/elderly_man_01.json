@@ -1,0 +1,120 @@
+{
+  "id": "elderly_man_01",
+  "name": "Kind Elderly Man",
+  "type": "human_npc",
+  "role": "elderly_civilian",
+  "visual_style": "ultra_photorealistic_next_gen_3d",
+  "reference_image": "elderly_man_reference.png",
+
+  "identity": {
+    "gender": "male",
+    "age": 76,
+    "height": 1.70,
+    "body_type": "slim_older_man",
+    "skin_tone": "light_fair",
+    "ethnicity": "white_american"
+  },
+
+  "face": {
+    "head_shape": "slightly_long_oval",
+    "hair": {
+      "color": "silver_white",
+      "style": "short_wavy_thinning_hair",
+      "texture": "fine_natural_hair"
+    },
+    "eyes": {
+      "color": "dark_brown",
+      "shape": "slightly_deep_set",
+      "expression": "warm_and_gentle"
+    },
+    "eyebrows": "thin_gray_eyebrows",
+    "nose": "prominent_natural_aged_nose",
+    "cheeks": "slightly_hollow",
+    "mouth": "subtle_warm_smile",
+    "skin_details": [
+      "deep_natural_forehead_wrinkles",
+      "crow_feet",
+      "nasolabial_folds",
+      "fine_skin_lines",
+      "age_spots",
+      "realistic_aged_skin_texture",
+      "natural_skin_sagging"
+    ]
+  },
+
+  "clothing": {
+    "jacket": {
+      "type": "old_brown_casual_jacket",
+      "color": "dark_weathered_brown",
+      "material": "worn_canvas_or_suede_like_fabric",
+      "details": ["visible_stitching", "front_pockets", "natural_fabric_wrinkles", "subtle_wear_marks"]
+    },
+    "shirt": {
+      "type": "button_up_plaid_shirt",
+      "color": "brown_gray_and_muted_beige",
+      "pattern": "small_classic_checkered_pattern"
+    },
+    "pants": {
+      "type": "casual_trousers",
+      "color": "dark_brown"
+    },
+    "shoes": {
+      "type": "old_casual_leather_shoes",
+      "color": "dark_brown",
+      "condition": "slightly_worn"
+    },
+    "belt": {
+      "type": "simple_leather_belt",
+      "color": "dark_brown"
+    }
+  },
+
+  "body_details": {
+    "shoulders": "slightly_narrow",
+    "arms": "thin_aged_arms",
+    "hands": "realistic_aged_hands_with_visible_veins",
+    "posture": "slightly_hunched",
+    "walking_style": "slow_gentle_older_man_walk",
+    "proportions": "realistic_aged_human_anatomy"
+  },
+
+  "personality": {
+    "traits": ["kind", "friendly", "gentle", "patient", "wise", "slightly_nostalgic"]
+  },
+
+  "facial_animations": [
+    "gentle_smile", "warm_laugh", "neutral", "concerned", "sad", "surprised",
+    "worried", "speaking", "looking_down", "looking_at_player"
+  ],
+
+  "animations": {
+    "idle": "relaxed_elderly_idle",
+    "walk": "slow_natural_elderly_walk",
+    "turn": "slow_gentle_body_turn",
+    "talk": "natural_elderly_conversation",
+    "laugh": "soft_natural_laughter",
+    "sit": "careful_sitting_down",
+    "stand": "slow_assisted_standing_motion",
+    "gesture": "gentle_hand_gestures"
+  },
+
+  "rig": {
+    "type": "humanoid",
+    "full_body": true,
+    "facial_rig": true,
+    "finger_rig": true,
+    "eye_tracking": true,
+    "lip_sync": true,
+    "age_appropriate_movement": true
+  },
+
+  "gameplay": {
+    "npc_category": "civilian",
+    "can_walk": true,
+    "can_talk": true,
+    "can_interact": true,
+    "can_react_to_player": true,
+    "can_sit": true,
+    "can_follow_player": false
+  }
+}

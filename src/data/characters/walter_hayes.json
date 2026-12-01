@@ -1,0 +1,277 @@
+
+{
+  "character": {
+    "id": "walter_hayes",
+    "name": "Walter Hayes",
+    "game": "NIGHT SHIFT",
+    "role": "Emily's Father",
+    "age": 55,
+    "gender": "male",
+    "reference_image": "assets/characters/walter/walter_reference.png",
+
+    "rendering": {
+      "style": "realistic_psychological_horror",
+      "visual_reference": "Fears to Fathom",
+      "quality": "high",
+      "realism": 0.96,
+      "use_pbr_materials": true,
+      "use_realistic_skin_shader": true,
+      "use_facial_animation": true,
+      "use_soft_shadows": true
+    },
+
+    "transform": {
+      "position": [0, 0, 0],
+      "rotation": [0, 0, 0],
+      "scale": [1, 1, 1]
+    },
+
+    "body": {
+      "height_cm": 180,
+      "weight_kg": 79,
+      "body_type": "average_mature",
+      "physique": "slightly_lean_older_man",
+      "shoulders": "medium_broad",
+      "posture": "slightly_heavy_tired_posture",
+      "anatomy": "realistic_mature_male"
+    },
+
+    "head": {
+      "shape": "rectangular_oval",
+      "jaw": "strong_slightly_aged",
+      "chin": "medium",
+      "cheekbones": "visible",
+      "forehead": "medium_high",
+      "nose": "straight_medium",
+      "lips": "thin_medium",
+      "wrinkles": {
+        "forehead": true,
+        "around_eyes": true,
+        "nasolabial_folds": true,
+        "intensity": 0.65
+      }
+    },
+
+    "face": {
+      "skin_tone": "light_neutral_aged",
+      "skin_details": {
+        "texture": "mature_realistic_skin",
+        "roughness": 0.78,
+        "subsurface_scattering": true,
+        "visible_pores": true,
+        "age_spots": "subtle",
+        "under_eye_bags": true,
+        "fine_wrinkles": true,
+        "no_beauty_filter": true
+      },
+
+      "eyes": {
+        "color": "dark_brown",
+        "shape": "slightly_deep_set",
+        "eyebrows": "thick_grey_brown",
+        "eyelids": "slightly_heavy",
+        "expression_default": "tired_serious",
+        "blink_animation": true,
+        "eye_tracking": true
+      },
+
+      "hair": {
+        "color": "silver_grey",
+        "style": "short_messy_wavy",
+        "length": "short_medium",
+        "texture": "thick_wavy",
+        "sides": "slightly_shorter",
+        "top": "messy_combed_back",
+        "individual_strands": true
+      },
+
+      "facial_hair": {
+        "type": "short_stubble",
+        "color": "grey_salt_and_pepper",
+        "density": "medium",
+        "coverage": "jaw_chin_and_upper_lip",
+        "realistic_strand_detail": true
+      },
+
+      "identity_constraints": {
+        "preserve_reference_face": true,
+        "preserve_grey_hair": true,
+        "preserve_facial_hair": true,
+        "preserve_age_details": true,
+        "avoid_generic_old_man_face": true
+      }
+    },
+
+    "clothing": {
+      "overcoat": {
+        "type": "long_wool_overcoat",
+        "color": "#292927",
+        "material": "dark_charcoal_wool",
+        "length": "below_knee",
+        "fit": "classic_regular",
+        "collar": "wide_folded_lapel",
+        "buttons": true,
+        "front_pockets": true,
+        "fabric_texture": true,
+        "natural_wrinkles": true
+      },
+
+      "sweater": {
+        "type": "dark_knit_sweater",
+        "color": "#292A29",
+        "material": "wool_knit",
+        "fit": "regular",
+        "neck": "round_or_high_neck",
+        "knit_texture": true
+      },
+
+      "shirt": {
+        "type": "button_up_shirt",
+        "color": "#42413F",
+        "material": "cotton",
+        "collar": "standard"
+      },
+
+      "pants": {
+        "type": "formal_dark_trousers",
+        "color": "#242321",
+        "fit": "straight",
+        "material": "dark_wool_blend"
+      },
+
+      "shoes": {
+        "type": "leather_dress_shoes",
+        "color": "#252321",
+        "material": "worn_dark_leather",
+        "style": "classic_formal"
+      }
+    },
+
+    "rig": {
+      "type": "humanoid",
+      "armature_required": true,
+      "facial_rig": true,
+      "finger_bones": true,
+      "coat_cloth_physics": true,
+      "ik_support": true
+    },
+
+    "facial_expressions": {
+      "neutral": {
+        "eyebrows": "slightly_tensed",
+        "eyes": "tired_direct_gaze",
+        "mouth": "closed"
+      },
+      "subtle_smile": {
+        "eyebrows": "relaxed",
+        "eyes": "softened",
+        "mouth": "small_controlled_smile"
+      },
+      "sad": {
+        "eyebrows": "inner_brows_raised",
+        "eyes": "downward",
+        "mouth": "slight_frown"
+      },
+      "grief": {
+        "eyebrows": "strongly_tensed",
+        "eyes": "downcast",
+        "mouth": "tight",
+        "head": "slightly_lowered"
+      },
+      "anger": {
+        "eyebrows": "lowered",
+        "eyes": "intense_stare",
+        "mouth": "tight"
+      },
+      "determined": {
+        "eyebrows": "slightly_lowered",
+        "eyes": "direct_unblinking_gaze",
+        "mouth": "firm"
+      },
+      "exhausted": {
+        "eyelids": "heavy",
+        "eyes": "downward",
+        "mouth": "relaxed"
+      }
+    },
+
+    "animations": {
+      "idle": {
+        "enabled": true,
+        "breathing": true,
+        "subtle_body_sway": true,
+        "slow_blinking": true,
+        "minimal_head_movement": true
+      },
+      "walking": {
+        "enabled": true,
+        "speed": 0.85,
+        "heavy_natural_steps": true,
+        "limited_arm_swing": true
+      },
+      "talking": {
+        "enabled": true,
+        "lip_sync": true,
+        "minimal_hand_gestures": true,
+        "head_gestures": true
+      },
+      "special": {
+        "placing_flowers": true,
+        "looking_at_cross": true,
+        "looking_down": true,
+        "hand_on_forehead": true,
+        "slow_head_turn": true,
+        "standing_still": true
+      },
+      "horror": {
+        "slowly_approaching": true,
+        "long_silent_stares": true,
+        "subtle_head_tilt": true,
+        "emotionally_distressed": true
+      },
+      "clothing": {
+        "coat_physics": true,
+        "sweater_folds": true
+      }
+    },
+
+    "gameplay": {
+      "is_playable_character": false,
+      "can_walk": true,
+      "can_talk": true,
+      "can_place_flowers": true,
+      "can_interact": true,
+      "can_trigger_dialogue": true,
+      "can_appear_outside_store": true,
+      "can_appear_inside_store": true
+    },
+
+    "audio": {
+      "voice_profile": {
+        "gender": "male",
+        "age_range": "middle_aged",
+        "tone": "deep_medium_low",
+        "delivery": "quiet_slow_controlled",
+        "emotion_sensitive": true,
+        "speech_style": "restrained_grief"
+      },
+      "footsteps": true,
+      "coat_friction": true,
+      "breathing": true
+    },
+
+    "optimization": {
+      "lod": true,
+      "lod_levels": 3,
+      "frustum_culling": true,
+      "shadow_casting": true,
+      "shadow_receiving": true
+    },
+
+    "asset_files": {
+      "model": "assets/characters/walter/walter_hayes.glb",
+      "textures": "assets/characters/walter/textures/",
+      "animations": "assets/characters/walter/animations/"
+    }
+  }
+}

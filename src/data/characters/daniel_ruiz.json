@@ -1,0 +1,380 @@
+
+{
+  "character": {
+    "id": "daniel_ruiz",
+    "name": "Daniel Ruiz",
+    "game": "NIGHT SHIFT",
+    "role": "Main Protagonist",
+    "age": 24,
+    "gender": "male",
+    "reference_image": "assets/characters/daniel/daniel_reference.png",
+
+    "rendering": {
+      "style": "realistic_psychological_horror",
+      "visual_reference": "Fears to Fathom",
+      "quality": "high",
+      "realism": 0.92,
+      "polygon_quality": "high",
+      "use_pbr_materials": true,
+      "use_realistic_skin_shader": true,
+      "use_soft_shadows": true,
+      "use_ambient_occlusion": true,
+      "use_facial_animation": true
+    },
+
+    "transform": {
+      "position": [0, 0, 0],
+      "rotation": [0, 0, 0],
+      "scale": [1, 1, 1],
+      "forward_axis": "+Z",
+      "up_axis": "+Y"
+    },
+
+    "body": {
+      "height_cm": 178,
+      "weight_kg": 72,
+      "body_type": "slim_average",
+      "physique": "naturally_lean_young_adult",
+      "shoulders": "medium_width",
+      "chest": "average",
+      "waist": "slim",
+      "arms": "natural_average",
+      "hands": "realistic_male_hands",
+      "legs": "average_length",
+      "posture": "slightly_relaxed",
+      "anatomy": "realistic_human_proportions"
+    },
+
+    "head": {
+      "shape": "oval_slightly_angular",
+      "jaw": "defined_but_not_heavy",
+      "chin": "medium",
+      "cheekbones": "subtle",
+      "forehead": "medium",
+      "ears": "natural_average",
+      "nose": {
+        "shape": "straight_natural",
+        "size": "medium",
+        "bridge": "moderate",
+        "tip": "rounded_natural"
+      },
+      "lips": {
+        "shape": "natural",
+        "upper_lip": "medium_thin",
+        "lower_lip": "medium"
+      }
+    },
+
+    "face": {
+      "skin_tone": "light_medium_neutral",
+      "skin_details": {
+        "texture": "realistic_human_skin",
+        "roughness": 0.72,
+        "subsurface_scattering": true,
+        "pores": true,
+        "subtle_freckles": true,
+        "minor_skin_imperfections": true,
+        "under_eye_details": true,
+        "no_beauty_filter": true,
+        "no_plastic_skin": true
+      },
+
+      "eyes": {
+        "color": "dark_brown",
+        "shape": "almond",
+        "size": "medium",
+        "eyelids": "natural",
+        "eyebrows": "dark_brown_thick_natural",
+        "eyelashes": "subtle",
+        "sclera": "natural_off_white",
+        "pupil_tracking": true,
+        "blink_animation": true,
+        "eye_wetness": true
+      },
+
+      "hair": {
+        "color": "dark_brown",
+        "style": "messy_medium_short",
+        "length": "medium_short",
+        "texture": "thick_wavy",
+        "front": "irregular_strands_falling_over_forehead",
+        "sides": "slightly_shorter_messy",
+        "back": "naturally_uneven",
+        "hairline": "natural",
+        "individual_strands": true,
+        "physics": "subtle_hair_movement"
+      },
+
+      "facial_hair": {
+        "beard": false,
+        "mustache": false,
+        "stubble": "very_subtle_or_clean_shaven"
+      },
+
+      "identity_constraints": {
+        "preserve_reference_face": true,
+        "preserve_eye_spacing": true,
+        "preserve_nose_shape": true,
+        "preserve_jaw_shape": true,
+        "preserve_hair_silhouette": true,
+        "avoid_generic_game_character_face": true
+      }
+    },
+
+    "clothing": {
+      "upper_body": {
+        "type": "short_sleeve_polo_shirt",
+        "color": "#202631",
+        "material": "dark_navy_cotton",
+        "fit": "regular_slightly_relaxed",
+        "collar": "folded_polo_collar",
+        "buttons": {
+          "count": 3,
+          "color": "#252A32",
+          "visible": true
+        },
+        "sleeves": "short_sleeves",
+        "fabric": {
+          "roughness": 0.88,
+          "normal_map": true,
+          "wrinkles": "subtle_natural_fabric_folds",
+          "stitching": true
+        },
+        "name_tag": {
+          "enabled": true,
+          "text": "Daniel",
+          "position": "left_chest",
+          "background": "#E5E2DA",
+          "text_color": "#252525",
+          "shape": "small_rectangular_badge"
+        }
+      },
+
+      "lower_body": {
+        "type": "jeans",
+        "color": "#292A2C",
+        "material": "dark_washed_denim",
+        "fit": "straight_regular",
+        "waist": "normal",
+        "pockets": {
+          "front": true,
+          "back": true,
+          "visible_stitching": true
+        },
+        "details": {
+          "fabric_texture": true,
+          "natural_folds": true,
+          "subtle_fading": true,
+          "belt_loops": true
+        }
+      },
+
+      "shoes": {
+        "type": "casual_sneakers",
+        "main_color": "#A9A49B",
+        "secondary_color": "#D1CCC1",
+        "sole_color": "#B8B2A7",
+        "style": "worn_everyday_sneakers",
+        "laces": true,
+        "visible_wear": true,
+        "realistic_materials": true
+      }
+    },
+
+    "materials": {
+      "skin": {
+        "shader": "MeshPhysicalMaterial",
+        "roughness": 0.72,
+        "metalness": 0.0
+      },
+      "shirt": {
+        "shader": "MeshStandardMaterial",
+        "roughness": 0.88,
+        "metalness": 0.0
+      },
+      "jeans": {
+        "shader": "MeshStandardMaterial",
+        "roughness": 0.92,
+        "metalness": 0.0
+      },
+      "shoes": {
+        "shader": "MeshStandardMaterial",
+        "roughness": 0.84,
+        "metalness": 0.0
+      },
+      "hair": {
+        "shader": "MeshPhysicalMaterial",
+        "roughness": 0.78,
+        "metalness": 0.0
+      }
+    },
+
+    "rig": {
+      "type": "humanoid",
+      "skeleton": "human_biped",
+      "armature_required": true,
+      "ik_support": true,
+      "root_motion": true,
+      "facial_rig": true,
+      "finger_bones": true,
+      "bone_names": {
+        "root": "Root",
+        "pelvis": "Hips",
+        "spine": "Spine",
+        "chest": "Chest",
+        "neck": "Neck",
+        "head": "Head",
+        "left_arm": "LeftArm",
+        "right_arm": "RightArm",
+        "left_hand": "LeftHand",
+        "right_hand": "RightHand",
+        "left_leg": "LeftUpLeg",
+        "right_leg": "RightUpLeg",
+        "left_foot": "LeftFoot",
+        "right_foot": "RightFoot"
+      }
+    },
+
+    "facial_expressions": {
+      "neutral": {
+        "eyebrows": "relaxed",
+        "eyes": "normal",
+        "mouth": "closed",
+        "intensity": 0.0
+      },
+      "worried": {
+        "eyebrows": "slightly_raised_and_tensed",
+        "eyes": "focused",
+        "mouth": "slightly_open",
+        "intensity": 0.65
+      },
+      "confused": {
+        "eyebrows": "asymmetric_raised",
+        "eyes": "slightly_narrowed",
+        "mouth": "slightly_open",
+        "intensity": 0.7
+      },
+      "fear": {
+        "eyebrows": "raised_and_tensed",
+        "eyes": "wide_open",
+        "mouth": "slightly_open",
+        "jaw": "tense",
+        "intensity": 0.9
+      },
+      "shock": {
+        "eyebrows": "fully_raised",
+        "eyes": "wide_open",
+        "mouth": "open",
+        "jaw": "dropped",
+        "intensity": 1.0
+      },
+      "sad": {
+        "eyebrows": "inner_brows_raised",
+        "eyes": "slightly_downward",
+        "mouth": "subtle_frown",
+        "intensity": 0.7
+      },
+      "angry": {
+        "eyebrows": "lowered",
+        "eyes": "intense_stare",
+        "mouth": "tight",
+        "intensity": 0.75
+      }
+    },
+
+    "animations": {
+      "idle": {
+        "enabled": true,
+        "breathing": true,
+        "breathing_intensity": 0.25,
+        "head_micro_movements": true,
+        "eye_movements": true,
+        "random_blink": true,
+        "weight_shifting": true
+      },
+      "walking": {
+        "enabled": true,
+        "speed": 1.0,
+        "natural_arm_swing": true,
+        "foot_planting": true,
+        "body_bounce": "subtle"
+      },
+      "running": {
+        "enabled": true,
+        "speed": 2.5,
+        "natural_body_motion": true
+      },
+      "turning": {
+        "enabled": true,
+        "head_turn_before_body": true,
+        "smooth_rotation": true
+      },
+      "interactions": {
+        "enabled": true,
+        "look_at_objects": true,
+        "reach_forward": true,
+        "pick_up_objects": true,
+        "use_phone": true,
+        "open_doors": true,
+        "hold_cup": true
+      },
+      "horror_reactions": {
+        "startled": true,
+        "slowly_turning_head": true,
+        "looking_over_shoulder": true,
+        "stepping_back": true,
+        "shaking_hands": true,
+        "nervous_breathing": true,
+        "frozen_in_fear": true
+      }
+    },
+
+    "audio": {
+      "voice_profile": {
+        "gender": "male",
+        "age_range": "young_adult",
+        "tone": "natural_mid_range",
+        "delivery": "subtle_realistic",
+        "emotion_sensitive": true
+      },
+      "footsteps": true,
+      "clothing_friction": true,
+      "breathing": true
+    },
+
+    "gameplay": {
+      "is_playable_character": true,
+      "first_person_mode": true,
+      "third_person_mode": true,
+      "can_interact": true,
+      "can_walk": true,
+      "can_run": true,
+      "can_crouch": true,
+      "can_use_phone": true,
+      "can_pick_up_items": true,
+      "can_open_doors": true,
+      "can_hold_objects": true
+    },
+
+    "optimization": {
+      "lod": true,
+      "lod_levels": 3,
+      "shadow_casting": true,
+      "shadow_receiving": true,
+      "frustum_culling": true,
+      "texture_compression": true,
+      "target_platform": "windows_pc",
+      "performance_priority": "balanced"
+    },
+
+    "asset_files": {
+      "model": "assets/characters/daniel/daniel_ruiz.glb",
+      "albedo": "assets/characters/daniel/textures/skin_albedo.png",
+      "normal": "assets/characters/daniel/textures/skin_normal.png",
+      "roughness": "assets/characters/daniel/textures/skin_roughness.png",
+      "hair": "assets/characters/daniel/textures/hair.png",
+      "shirt": "assets/characters/daniel/textures/shirt.png",
+      "jeans": "assets/characters/daniel/textures/jeans.png"
+    }
+  }
+}

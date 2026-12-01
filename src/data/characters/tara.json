@@ -1,0 +1,244 @@
+
+{
+  "character": {
+    "id": "tara",
+    "name": "Tara",
+    "game": "NIGHT SHIFT",
+    "role": "Daniel's Coworker",
+    "age": 23,
+    "gender": "female",
+    "reference_image": "assets/characters/tara/tara_reference.png",
+
+    "rendering": {
+      "style": "realistic_psychological_horror",
+      "visual_reference": "Fears to Fathom",
+      "quality": "high",
+      "realism": 0.92,
+      "use_pbr_materials": true,
+      "use_realistic_skin_shader": true,
+      "use_facial_animation": true,
+      "use_soft_shadows": true
+    },
+
+    "transform": {
+      "position": [0, 0, 0],
+      "rotation": [0, 0, 0],
+      "scale": [1, 1, 1]
+    },
+
+    "body": {
+      "height_cm": 166,
+      "weight_kg": 55,
+      "body_type": "slim_average",
+      "physique": "natural_slim_feminine",
+      "shoulders": "narrow_medium",
+      "posture": "relaxed_natural",
+      "anatomy": "realistic_human_proportions"
+    },
+
+    "head": {
+      "shape": "soft_oval",
+      "jaw": "soft_defined",
+      "chin": "rounded",
+      "cheekbones": "subtle",
+      "nose": "small_natural_straight",
+      "lips": "natural_medium_full"
+    },
+
+    "face": {
+      "skin_tone": "light_warm_neutral",
+      "skin_details": {
+        "texture": "realistic_human_skin",
+        "roughness": 0.72,
+        "subsurface_scattering": true,
+        "subtle_freckles": true,
+        "natural_skin_imperfections": true,
+        "visible_pores": true,
+        "no_plastic_skin": true
+      },
+
+      "eyes": {
+        "color": "hazel_brown",
+        "shape": "almond",
+        "size": "medium",
+        "eyebrows": "dark_brown_natural_thick",
+        "eyelashes": "natural",
+        "blink_animation": true,
+        "eye_tracking": true
+      },
+
+      "hair": {
+        "color": "dark_chestnut_brown",
+        "style": "messy_high_ponytail",
+        "length": "long",
+        "texture": "slightly_wavy",
+        "front": "loose_strands_framing_face",
+        "sides": "loose_flyaway_hair",
+        "back": "tied_high_ponytail",
+        "individual_strands": true,
+        "physics": "subtle_hair_movement"
+      },
+
+      "identity_constraints": {
+        "preserve_reference_face": true,
+        "preserve_hair_style": true,
+        "preserve_eye_shape": true,
+        "preserve_nose_and_lips": true,
+        "avoid_generic_character_face": true
+      }
+    },
+
+    "clothing": {
+      "jacket": {
+        "type": "zip_up_casual_jacket",
+        "color": "#343C4C",
+        "material": "dark_navy_cotton",
+        "fit": "slightly_relaxed",
+        "zipper": "front_metal_zipper",
+        "collar": "short_standing_collar",
+        "sleeves": "long",
+        "cuffs": "elastic_ribbed",
+        "fabric_texture": true,
+        "natural_wrinkles": true,
+        "name_tag": {
+          "enabled": true,
+          "position": "left_chest",
+          "shape": "small_rectangular_badge",
+          "color": "#D8D7D0"
+        }
+      },
+
+      "shirt": {
+        "type": "basic_t_shirt",
+        "color": "#777982",
+        "material": "cotton",
+        "fit": "regular"
+      },
+
+      "pants": {
+        "type": "straight_fit_jeans",
+        "color": "#242426",
+        "material": "dark_denim",
+        "visible_stitching": true,
+        "natural_folds": true
+      },
+
+      "shoes": {
+        "type": "casual_sneakers",
+        "color": "#B7B1A6",
+        "secondary_color": "#D6D0C5",
+        "style": "worn_everyday_sneakers",
+        "laces": true
+      }
+    },
+
+    "rig": {
+      "type": "humanoid",
+      "armature_required": true,
+      "facial_rig": true,
+      "finger_bones": true,
+      "hair_physics": true,
+      "ik_support": true
+    },
+
+    "facial_expressions": {
+      "neutral": {
+        "eyebrows": "relaxed",
+        "eyes": "normal",
+        "mouth": "closed"
+      },
+      "friendly": {
+        "eyebrows": "relaxed",
+        "eyes": "warm",
+        "mouth": "subtle_smile"
+      },
+      "worried": {
+        "eyebrows": "slightly_raised",
+        "eyes": "focused",
+        "mouth": "slightly_open"
+      },
+      "confused": {
+        "eyebrows": "asymmetric_raised",
+        "eyes": "narrowed",
+        "mouth": "slightly_open"
+      },
+      "fear": {
+        "eyebrows": "raised_and_tensed",
+        "eyes": "wide_open",
+        "mouth": "open"
+      },
+      "serious": {
+        "eyebrows": "slightly_lowered",
+        "eyes": "direct_gaze",
+        "mouth": "closed"
+      }
+    },
+
+    "animations": {
+      "idle": {
+        "enabled": true,
+        "breathing": true,
+        "natural_blinking": true,
+        "eye_movements": true,
+        "weight_shifting": true
+      },
+      "walking": {
+        "enabled": true,
+        "natural_arm_swing": true,
+        "foot_planting": true
+      },
+      "talking": {
+        "enabled": true,
+        "lip_sync": true,
+        "head_gestures": true,
+        "hand_gestures": true
+      },
+      "horror_reactions": {
+        "startled": true,
+        "nervous_looking_around": true,
+        "stepping_back": true,
+        "worried_expression": true,
+        "frozen_in_fear": true
+      },
+      "hair": {
+        "ponytail_swing": true,
+        "loose_strand_movement": true
+      }
+    },
+
+    "gameplay": {
+      "is_playable_character": false,
+      "can_walk": true,
+      "can_talk": true,
+      "can_use_phone": true,
+      "can_interact": true,
+      "can_trigger_dialogue": true,
+      "can_leave_store": true
+    },
+
+    "audio": {
+      "voice_profile": {
+        "gender": "female",
+        "tone": "natural_young_adult",
+        "delivery": "casual_conversational",
+        "emotion_sensitive": true
+      },
+      "footsteps": true,
+      "clothing_friction": true
+    },
+
+    "optimization": {
+      "lod": true,
+      "lod_levels": 3,
+      "frustum_culling": true,
+      "shadow_casting": true,
+      "shadow_receiving": true
+    },
+
+    "asset_files": {
+      "model": "assets/characters/tara/tara.glb",
+      "textures": "assets/characters/tara/textures/",
+      "animations": "assets/characters/tara/animations/"
+    }
+  }
+}

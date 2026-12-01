@@ -1,0 +1,116 @@
+{
+  "id": "police_officer_bald_02",
+  "name": "Bald Officer",
+  "type": "human_npc",
+  "role": "secondary_police_officer",
+  "visual_style": "ultra_photorealistic_next_gen_3d",
+  "reference_image": "bald_police_officer_reference.png",
+
+  "identity": {
+    "gender": "male",
+    "age": 42,
+    "height": 1.84,
+    "body_type": "athletic_muscular",
+    "skin_tone": "light_medium",
+    "ethnicity": "white_american"
+  },
+
+  "face": {
+    "head_shape": "broad_angular",
+    "hair": {
+      "style": "completely_shaved",
+      "color": "none",
+      "facial_hair": "clean_shaven"
+    },
+    "eyes": {
+      "color": "dark_brown",
+      "shape": "slightly_deep_set",
+      "expression": "serious_and_observant"
+    },
+    "eyebrows": "thick_dark_brown",
+    "nose": "straight_medium_width",
+    "jaw": "strong_defined_jawline",
+    "skin_details": [
+      "realistic_skin_pores",
+      "subtle_forehead_wrinkles",
+      "natural_under_eye_details",
+      "subtle_skin_imperfections",
+      "realistic_ear_geometry"
+    ]
+  },
+
+  "clothing": {
+    "uniform": {
+      "shirt": "dark_navy_short_sleeve_police_uniform",
+      "pants": "dark_navy_police_trousers",
+      "boots": "black_tactical_police_boots",
+      "belt": "black_tactical_duty_belt"
+    },
+    "equipment": [
+      "metal_police_badge",
+      "police_shoulder_patches",
+      "radio",
+      "radio_shoulder_microphone",
+      "handcuffs_pouch",
+      "holster",
+      "utility_pouches",
+      "black_wristwatch"
+    ],
+    "materials": {
+      "uniform": "realistic_matte_fabric",
+      "badge": "aged_polished_metal",
+      "belt": "textured_black_leather",
+      "boots": "worn_black_leather"
+    }
+  },
+
+  "body_details": {
+    "shoulders": "broad",
+    "arms": "strong_moderately_muscular",
+    "hands": "realistic_anatomical_hands",
+    "posture": "upright_authoritative",
+    "proportions": "realistic_human_anatomy"
+  },
+
+  "personality": {
+    "traits": ["disciplined", "serious", "observant", "professional", "reserved"]
+  },
+
+  "facial_animations": [
+    "neutral",
+    "angry",
+    "suspicious",
+    "focused",
+    "concerned",
+    "speaking",
+    "looking_sideways"
+  ],
+
+  "animations": {
+    "idle": "professional_police_idle",
+    "walk": "realistic_police_walk",
+    "run": "tactical_police_run",
+    "turn": "natural_upper_body_turn",
+    "radio": "raise_hand_to_shoulder_radio",
+    "investigate": "careful_observation_animation"
+  },
+
+  "rig": {
+    "type": "humanoid",
+    "full_body": true,
+    "facial_rig": true,
+    "finger_rig": true,
+    "eye_tracking": true,
+    "lip_sync": true
+  },
+
+  "gameplay": {
+    "npc_category": "police",
+    "can_walk": true,
+    "can_talk": true,
+    "can_patrol": true,
+    "can_interact": true,
+    "can_use_radio": true,
+    "can_react_to_player": true
+  }
+}

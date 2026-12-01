@@ -1,0 +1,300 @@
+
+{
+  "character": {
+    "id": "officer_ruiz",
+    "name": "Officer Ruiz",
+    "game": "NIGHT SHIFT",
+    "role": "First Responding Police Officer",
+    "age": 40,
+    "gender": "male",
+    "reference_image": "assets/characters/officer_ruiz/officer_ruiz_reference.png",
+
+    "rendering": {
+      "style": "realistic_psychological_horror",
+      "visual_reference": "Fears to Fathom",
+      "quality": "high",
+      "realism": 0.95,
+      "use_pbr_materials": true,
+      "use_realistic_skin_shader": true,
+      "use_facial_animation": true,
+      "use_soft_shadows": true
+    },
+
+    "transform": {
+      "position": [0, 0, 0],
+      "rotation": [0, 0, 0],
+      "scale": [1, 1, 1]
+    },
+
+    "body": {
+      "height_cm": 182,
+      "weight_kg": 88,
+      "body_type": "solid_athletic",
+      "physique": "strong_average_build",
+      "shoulders": "broad",
+      "chest": "broad",
+      "arms": "strong",
+      "posture": "upright_authoritative",
+      "anatomy": "realistic_mature_male"
+    },
+
+    "head": {
+      "shape": "square_rectangular",
+      "jaw": "strong",
+      "chin": "defined",
+      "cheekbones": "moderate",
+      "nose": "straight_medium",
+      "forehead": "medium",
+      "facial_structure": "mature_masculine"
+    },
+
+    "face": {
+      "skin_tone": "light_medium_neutral",
+      "skin_details": {
+        "texture": "realistic_mature_skin",
+        "roughness": 0.75,
+        "subsurface_scattering": true,
+        "visible_pores": true,
+        "fine_wrinkles": true,
+        "subtle_under_eye_details": true
+      },
+
+      "eyes": {
+        "color": "dark_brown",
+        "shape": "slightly_deep_set",
+        "eyebrows": "dark_brown_thick",
+        "eyelids": "natural",
+        "expression_default": "serious_observant",
+        "blink_animation": true,
+        "eye_tracking": true
+      },
+
+      "hair": {
+        "color": "dark_brown",
+        "style": "short_wavy_combed_back",
+        "length": "short",
+        "sides": "shorter",
+        "top": "slightly_curled",
+        "texture": "thick_natural",
+        "individual_strands": true
+      },
+
+      "facial_hair": {
+        "type": "thick_mustache",
+        "color": "dark_brown",
+        "style": "full_natural_mustache",
+        "density": "thick",
+        "coverage": "upper_lip_only",
+        "edges": "well_defined",
+        "realistic_strand_detail": true
+      },
+
+      "identity_constraints": {
+        "preserve_reference_face": true,
+        "preserve_thick_mustache": true,
+        "preserve_hair_style": true,
+        "preserve_square_jaw": true,
+        "avoid_generic_police_face": true
+      }
+    },
+
+    "clothing": {
+      "uniform": {
+        "type": "short_sleeve_police_uniform",
+        "color": "#172333",
+        "material": "dark_navy_uniform_fabric",
+        "fit": "professional_regular",
+        "buttons": true,
+        "collar": "police_uniform_collar",
+        "shoulder_epaulettes": true,
+        "chest_pockets": 2,
+        "fabric_texture": true,
+        "visible_stitching": true,
+
+        "badge": {
+          "enabled": true,
+          "position": "left_chest",
+          "material": "aged_silver_metal",
+          "shape": "police_shield",
+          "text": "POLICE"
+        },
+
+        "shoulder_patch": {
+          "enabled": true,
+          "position": "upper_sleeve",
+          "shape": "shield",
+          "background": "#26364A",
+          "border": "gold",
+          "text": "POLICE",
+          "embroidered_detail": true
+        },
+
+        "radio": {
+          "enabled": true,
+          "position": "left_shoulder",
+          "type": "police_shoulder_radio",
+          "antenna": true,
+          "speaker": true
+        }
+      },
+
+      "utility_belt": {
+        "enabled": true,
+        "color": "#171717",
+        "material": "black_leather_and_gear",
+        "buckle": "metal",
+        "items": [
+          "radio_holder",
+          "holster",
+          "handcuff_pouch",
+          "utility_pouches",
+          "flashlight_holder",
+          "belt_accessories"
+        ],
+        "realistic_attachment": true
+      },
+
+      "pants": {
+        "type": "police_uniform_trousers",
+        "color": "#172333",
+        "material": "dark_navy_tactical_fabric",
+        "fit": "straight_regular",
+        "cargo_pockets": true,
+        "natural_folds": true
+      },
+
+      "shoes": {
+        "type": "police_duty_boots",
+        "color": "#151515",
+        "material": "black_leather",
+        "style": "professional_police_boots",
+        "laces": true,
+        "realistic_wear": true
+      },
+
+      "accessories": {
+        "wristwatch": {
+          "enabled": true,
+          "position": "left_wrist",
+          "color": "black"
+        }
+      }
+    },
+
+    "rig": {
+      "type": "humanoid",
+      "armature_required": true,
+      "facial_rig": true,
+      "finger_bones": true,
+      "ik_support": true,
+      "equipment_attached_to_bones": true
+    },
+
+    "facial_expressions": {
+      "neutral": {
+        "eyebrows": "slightly_lowered",
+        "eyes": "observant",
+        "mouth": "closed"
+      },
+      "serious": {
+        "eyebrows": "lowered",
+        "eyes": "direct_focused_gaze",
+        "mouth": "firm"
+      },
+      "suspicious": {
+        "eyebrows": "slightly_raised",
+        "eyes": "narrowed",
+        "mouth": "tight"
+      },
+      "questioning": {
+        "eyebrows": "one_slightly_raised",
+        "eyes": "focused",
+        "mouth": "slightly_open"
+      },
+      "concerned": {
+        "eyebrows": "slightly_tensed",
+        "eyes": "softened",
+        "mouth": "subtle_frown"
+      },
+      "angry": {
+        "eyebrows": "strongly_lowered",
+        "eyes": "intense",
+        "mouth": "tight"
+      }
+    },
+
+    "animations": {
+      "idle": {
+        "enabled": true,
+        "breathing": true,
+        "natural_blinking": true,
+        "subtle_weight_shifting": true,
+        "professional_stance": true
+      },
+      "walking": {
+        "enabled": true,
+        "speed": 1.0,
+        "firm_footsteps": true,
+        "controlled_arm_swing": true
+      },
+      "talking": {
+        "enabled": true,
+        "lip_sync": true,
+        "professional_hand_gestures": true,
+        "head_gestures": true
+      },
+      "special": {
+        "looking_at_daniel": true,
+        "questioning_daniel": true,
+        "checking_identification": true,
+        "using_radio": true,
+        "looking_at_evidence": true,
+        "hand_on_utility_belt": true,
+        "walking_toward_vehicle": true
+      },
+      "equipment": {
+        "radio_hand_interaction": true,
+        "belt_accessory_attachment": true,
+        "holster_attachment": true
+      }
+    },
+
+    "gameplay": {
+      "is_playable_character": false,
+      "can_walk": true,
+      "can_talk": true,
+      "can_use_radio": true,
+      "can_interact": true,
+      "can_trigger_dialogue": true,
+      "can_inspect_evidence": true,
+      "can_arrest_character": true
+    },
+
+    "audio": {
+      "voice_profile": {
+        "gender": "male",
+        "age_range": "middle_aged",
+        "tone": "medium_low_authoritative",
+        "delivery": "calm_professional_direct",
+        "emotion_sensitive": true
+      },
+      "footsteps": true,
+      "uniform_friction": true,
+      "radio_static": true
+    },
+
+    "optimization": {
+      "lod": true,
+      "lod_levels": 3,
+      "frustum_culling": true,
+      "shadow_casting": true,
+      "shadow_receiving": true
+    },
+
+    "asset_files": {
+      "model": "assets/characters/officer_ruiz/officer_ruiz.glb",
+      "textures": "assets/characters/officer_ruiz/textures/",
+      "animations": "assets/characters/officer_ruiz/animations/"
+    }
+  }
+}
