@@ -1,0 +1,10 @@
+import { createRequire } from 'module'; const require = createRequire(import.meta.url); const { chromium } = require(process.env.PW_PATH || 'playwright');
+const url = process.argv[2] || 'http://localhost:5173/';
+const b = await chromium.launch({ args: ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist', '--autoplay-policy=no-user-gesture-required'] });
+const p = await b.newPage({ viewport: { width: 1280, height: 720 } });
+const logs = []; p.on('console', (m) => { if (['error', 'warning'].includes(m.type())) logs.push(m.type() + ': ' + m.text()); }); p.on('pageerror', (e) => logs.push('PAGEERROR: ' + e.stack));
+await p.goto(url); await p.waitForFunction(() => window.__game && window.__game.state === 'menu', null, { timeout: 60000 }).catch(() => {});
+await p.waitForTimeout(1500);
+console.log('state', await p.evaluate(() => window.__game?.state), 'errors', await p.evaluate(() => window.__game?.errors));
+await p.screenshot({ path: 'shots/menu.png' });
+console.log(logs.slice(0, 30).join('\n')); await b.close();

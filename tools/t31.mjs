@@ -1,0 +1,11 @@
+import { launch } from './lib.mjs';
+const { b, p, logs, shot, ev } = await launch();
+const info = () => ev(() => { const g = __game; g.renderer.renderer.info.autoReset = true; g.renderer.render(); const i = g.renderer.renderer.info; let meshes = 0, shadowCasters = 0, lights = 0, mats = new Set(), geos = new Set(); g.renderer.scene.traverse(o => { if (o.isMesh) { meshes++; if (o.castShadow) shadowCasters++; mats.add(o.material); geos.add(o.geometry); } if (o.isLight) lights++; }); return { calls: i.render.calls, tris: i.render.triangles, geoms: i.memory.geometries, tex: i.memory.textures, meshes, shadowCasters, lights, uniqMats: mats.size, uniqGeo: geos.size }; });
+console.log('menu', JSON.stringify(await info()));
+await p.evaluate(() => document.querySelector('#btn-new').click()); await p.waitForFunction(() => __game.state === 'playing' || __game.state === 'cutscene', null, { timeout: 60000 });
+await ev(async () => { __game.manual = true; await __game.simulate(2, 0.05, true); });
+console.log('store', JSON.stringify(await info()));
+await ev(() => { const g = __game; g.player.teleport(0, 12, 0); });
+await ev(async () => { await __game.simulate(1, 0.05, true); });
+console.log('outside', JSON.stringify(await info()));
+await b.close();

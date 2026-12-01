@@ -1,0 +1,12 @@
+import { launch } from './lib.mjs';
+const { b, p, logs, shot, ev } = await launch();
+await ev(() => { __game.manual = true; __game.world.cams.update = () => {}; });
+await p.click('#btn-new'); await ev(() => __game.simulate(9, 0.05, false));
+await ev(() => { const g = __game, W = g.world; g.characters.despawn('tara'); g.subtitles.clear(); W.props.receipt.visible = true; W.props.bag.visible = true; W.vehicles.truck.place(14.6, 17.8, Math.PI); W.vehicles.cruiser.place(6.4, 10.8, Math.PI); W.vehicles.cruiser.setLights(true); W.lighting.setPolice(true); });
+const view = async (name, x, z, tx, ty, tz) => { await ev(([x, z, tx, ty, tz]) => { const g = __game; g.cinematicActive = false; g.cam.mode = 'player'; g.setState('playing'); g.player.teleport(x, z, 0); g.player.lookAtPoint(tx, tz); g.player.pitch = Math.atan2(ty - 1.65, Math.hypot(tx - x, tz - z)); return g.simulate(0.8, 0.05, true); }, [x, z, tx, ty, tz]); await shot(name); };
+await view('t7_receipt', 4.0, 1.4, 3.95, 1.06, 2.72);
+await view('t7_bag', 4.5, 1.4, 4.7, 1.12, 2.75);
+await view('t7_truck', 6, 8, 14.6, 1.2, 17.8);
+await view('t7_cross', 8, 14, 12.2, 0.8, 20.5);
+await view('t7_cruiser', 0, 7, 6.4, 1.0, 10.8);
+console.log(await ev(() => __game.errors)); await b.close();

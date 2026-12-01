@@ -1,0 +1,17 @@
+NIGHT SHIFT — installation (read this first)
+
+1. Create ONE empty folder, e.g.  NIGHT-SHIFT
+2. Extract EVERY numbered ZIP part into that SAME folder:
+      NIGHT-SHIFT-PART1-of-N.zip, NIGHT-SHIFT-PART2-of-N.zip, ...
+   If your unzip program asks about merging folders or replacing files, answer Yes / Merge / Yes to All.
+   (The game is split only because the six character models are too big for one file.)
+3. Install Node.js 18 or newer from https://nodejs.org if you do not have it.
+4. Open a terminal INSIDE the extracted folder (the one that contains package.json) and run:
+      npm install
+      npm start
+5. Open http://localhost:5173 in Chrome / Edge / Firefox.
+
+If npm start says character files are missing, one part was not extracted into the same folder. Extract all parts again.
+
+All rights and benefits of this game belong to Reza Alimohammadi and Mehrshad Jamshidi.
+تمام حقوق و منافع این بازی متعلق به آقایان رضا علیمحمدی و مهرشاد جمشیدی می‌باشد.
