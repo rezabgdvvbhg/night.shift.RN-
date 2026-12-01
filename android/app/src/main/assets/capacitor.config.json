@@ -1,0 +1,9 @@
+{
+	"appId": "com.nightshift.game",
+	"appName": "NIGHT SHIFT",
+	"webDir": "dist",
+	"backgroundColor": "#000000",
+	"android": {
+		"allowMixedContent": false
+	}
+}
